@@ -16,7 +16,7 @@
 
 <div class="legal">
 <h1>Single Page Calories Health Information</h1>
-<p class="muted">Updated December 17, 2026</p>
+<p class="muted">Updated December 29, 2026</p>
 
 <div class="note">
 	<p><strong>Not medical advice.</strong> Single Page Calories is for general information only. It does not diagnose, treat or prevent any condition, and it does not replace advice from a doctor, dietitian or other qualified professional. Talk to one before making significant changes to your diet or exercise, especially if you are pregnant, have a medical condition, or have a history of disordered eating.</p>
@@ -24,9 +24,9 @@
 
 <h2>How the numbers are calculated</h2>
 <ul>
-	<li><strong>Calories burned today</strong> adds up your average daily resting energy and average daily active energy from Apple Health over the last 14 days, the calories from today’s workouts, and an allowance for digesting food (the thermic effect of food, taken as 10% of what you’ve eaten).</li>
-	<li><strong>Calories left</strong> is calories burned minus the calories you’ve logged today. If it’s negative, you’ve eaten more than you’ve burned.</li>
-	<li><strong>Projected weight change</strong> converts the difference between calories eaten and burned into weight, using about 3,500 calories per pound (about 7,700 per kilogram). “Today so far” counts only what you’ve logged so far today; “Last 7 days” uses the past week’s totals.</li>
+	<li><strong>Target</strong> is the calories you’re expected to burn today. It adds your average daily resting energy and average daily active energy from Apple Health over the previous 7 full days. Days with nothing recorded are skipped. Active energy already includes workouts.</li>
+	<li><strong>Calories left</strong> is your target minus the calories you’ve logged today. If it’s negative, you’ve eaten more than your target.</li>
+	<li><strong>Projected weight change</strong> converts the difference between calories eaten and burned into weight, using about 3,500 calories per pound (about 7,700 per kilogram). “Today so far” counts only what you’ve logged so far today; “Last 7 days” uses the past week’s totals, and adds an allowance for digesting food (10% of what you ate) to the calories burned.</li>
 </ul>
 
 <h2>Limits of these estimates</h2>
@@ -41,7 +41,7 @@
 	<li><strong>USDA FoodData Central</strong> (<a href="https://fdc.nal.usda.gov">fdc.nal.usda.gov</a>), U.S. Department of Agriculture, Agricultural Research Service.</li>
 	<li><strong>Open Food Facts</strong> (<a href="https://openfoodfacts.org">openfoodfacts.org</a>), a free, crowd-sourced database made available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. Entries are added by volunteers and may contain mistakes, so check calories against the package label when you can.</li>
 </ul>
-<p>Search results show which source each food came from. You can always change the calories before saving.</p>
+<p>Search results show which source each food came from. If you scan a Nutrition Facts label, the calories come from that label. If you describe a meal, Apple’s on-device model picks out the foods and matches them to entries in these databases; the calories come from the database, not the model. Scans and matches can be wrong, so check them before saving. You can always change the calories.</p>
 
 <h2>Apple Health permissions</h2>
 <p>The app reads resting energy, active energy, workouts, dietary energy and body weight, and writes dietary energy and body weight. See the <a href="privacy.html">Privacy Policy</a> for details. To change access, open <strong>Settings › Health › Data Access &amp; Devices › Single Page Calories</strong>.</p>
